@@ -131,9 +131,12 @@ class ICalendarReader:
                 new_start = self._dt(props, "DTSTART", default_tz)
                 ov = Override(recurrence_id=rid, new_start=new_start,
                               sequence=sequence)
+                if "LOCATION" in props:
+                    loc_name = props["LOCATION"][2]
+                    ov.room = rooms.get(loc_name)
                 if "SUMMARY" in props:
                     ov.summary = _unescape_text(props["SUMMARY"][2])
-                series.overrides.append(ov)
+                series.upsert_override(ov)
 
         # 主事件自带的 EXDATE
         for ev in events:
@@ -277,7 +280,8 @@ class ICalendarWriter:
             out.append(self._line(f"DTEND;{end_spec}"))
             summary = ov.summary or s.summary
             out.append(self._line(f"SUMMARY:{_escape_text(summary)}"))
-            out.append(self._line(f"LOCATION:{_escape_text(s.room.name)}"))
+            out.append(self._line(
+                f"LOCATION:{_escape_text(ov.effective_room(s).name)}"))
         out.append("END:VEVENT\r\n")
         return "".join(out)
 

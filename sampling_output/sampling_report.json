@@ -1,0 +1,115 @@
+{
+  "record_kind": "anonymous-aggregate-sampling-record",
+  "report_id": "RPT-SHIFT-FINAL-07-0001",
+  "shift_id": "SHIFT-FINAL-07",
+  "researcher_id": "stat-ext-07",
+  "purpose": "facility-turnover",
+  "permit_id": "PERM-FINAL",
+  "permit_version": 2,
+  "generated_at": "2026-11-19T21:20:00+00:00",
+  "budget": {
+    "total": 4,
+    "used": 4,
+    "remaining": 0
+  },
+  "totals": {
+    "planned": 4,
+    "recorded": 4,
+    "busy": 3,
+    "free": 1,
+    "withheld": 1,
+    "real_sampling": true
+  },
+  "rounds": [
+    {
+      "round_id": "R1",
+      "index": 1,
+      "status": "completed",
+      "planned": 2,
+      "recorded": 2,
+      "busy": 1,
+      "free": 1,
+      "withheld": 0,
+      "coverage": [
+        {
+          "room": "接待室A",
+          "start": "2026-11-19T14:00:00+00:00",
+          "end": "2026-11-19T15:00:00+00:00",
+          "sample_count": 1
+        },
+        {
+          "room": "接待室B",
+          "start": "2026-11-19T14:00:00+00:00",
+          "end": "2026-11-19T15:00:00+00:00",
+          "sample_count": 1
+        }
+      ]
+    },
+    {
+      "round_id": "R2",
+      "index": 2,
+      "status": "completed",
+      "planned": 1,
+      "recorded": 1,
+      "busy": 1,
+      "free": 0,
+      "withheld": 0,
+      "coverage": [
+        {
+          "room": "接待室B",
+          "start": "2026-11-19T19:00:00+00:00",
+          "end": "2026-11-19T20:00:00+00:00",
+          "sample_count": 1
+        }
+      ]
+    },
+    {
+      "round_id": "R3",
+      "index": 3,
+      "status": "completed",
+      "planned": 1,
+      "recorded": 1,
+      "busy": 1,
+      "free": 0,
+      "withheld": 1,
+      "coverage": [
+        {
+          "room": "接待室A",
+          "start": "2026-11-19T21:00:00+00:00",
+          "end": "2026-11-19T22:00:00+00:00",
+          "sample_count": 1
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "room": "接待室A",
+      "start": "2026-11-19T14:00:00+00:00",
+      "end": "2026-11-19T15:00:00+00:00",
+      "sample_count": 1
+    },
+    {
+      "room": "接待室A",
+      "start": "2026-11-19T21:00:00+00:00",
+      "end": "2026-11-19T22:00:00+00:00",
+      "sample_count": 1
+    },
+    {
+      "room": "接待室B",
+      "start": "2026-11-19T14:00:00+00:00",
+      "end": "2026-11-19T15:00:00+00:00",
+      "sample_count": 1
+    },
+    {
+      "room": "接待室B",
+      "start": "2026-11-19T19:00:00+00:00",
+      "end": "2026-11-19T20:00:00+00:00",
+      "sample_count": 1
+    }
+  ],
+  "notes": [
+    "当班有效样本预算已用尽",
+    "部分计划位置因最新许可/合规场馆/预算在写入前被拦下，未形成样本，亦无单房轨迹"
+  ]
+}
